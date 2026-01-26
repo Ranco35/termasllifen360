@@ -1,395 +1,359 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tour start="node2" hassounds="1" apprev="20986" appversion="7.1.8">
-  <panorama id="node2">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+<tour apprev="22072" appversion="8.0 beta 2" hassounds="1" start="node2">
+  <panorama hideabout="1" id="node2">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="Eduardo Proboste" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node2" source="" tags="Fotos360 termas llifen" title="Inicio 1"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="-47.43" tilt="-55.83" fov="120"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="270" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="120" pan="-47.43" projection="4" tilt="-55.83"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node2" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="Eduardo Proboste" title="Inicio 1" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-225.89" url="{node1}" id="Point01" tilt="-83.13" target="-88.4/-21.2/70.0" title="Parque" description=""/>
-      <hotspot skinid="ht_node" pan="-32.36" url="{node5}" id="Point02" tilt="-69.62" target="" title="Restaurante Sazon" description=""/>
-      <hotspot skinid="ht_node" pan="-36.54" url="{node4}" id="Point03" tilt="-75.18" target="" title="Recpeción Hotel Spa Termas LLifén" description=""/>
-      <hotspot skinid="ht_node" pan="-346.12" url="{node6}" id="Point04" tilt="-82.04" target="" title="Piscina Termal" description=""/>
-      <hotspot skinid="ht_node" pan="-164.71" url="{node3}" id="Point05" tilt="-76.31" target="" title="Habitación 6" description="Comodas habitaciones  1 cama king 2 camas de 1 plaza + frigobar"/>
-      <hotspot skinid="ht_node" pan="-12.63" url="{node2}" id="Point06" tilt="75.75" target="" title="Inicio 1" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="134.11" skinid="ht_node" target="-88.4/-21.2/70.0" tilt="-83.13" title="Parque" url="{node1}"/>
+      <hotspot description="" id="Point02" pan="-32.36" skinid="ht_node" target="" tilt="-69.62" title="Restaurante Sazon" url="{node5}"/>
+      <hotspot description="" id="Point03" pan="-36.54" skinid="ht_node" target="" tilt="-75.18" title="Recpeción Hotel Spa Termas LLifén" url="{node4}"/>
+      <hotspot description="" id="Point04" pan="13.88" skinid="ht_node" target="" tilt="-82.04" title="Piscina Termal" url="{node6}"/>
+      <hotspot description="Comodas habitaciones  1 cama king 2 camas de 1 plaza + frigobar" id="Point05" pan="-164.71" skinid="ht_node" target="" tilt="-76.31" title="Habitación 6" url="{node3}"/>
+      <hotspot description="" id="Point06" pan="-12.63" skinid="ht_node" target="" tilt="75.75" title="Inicio 1" url="{node2}"/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0">
-      <clip animtype="0" nextcliptitle="Clip01" nodeid="" animtitle="Animation01" cliptitle="Clip01" length="142" nextclipstartview="-47.43/-55.83/120/4" nextclipnodeid="node2" transitiontype="0">
-        <keyframe valuestring="" transitiontime="0" property="0" type="0" additionaltrackid="" time="0" value="-47.43"/>
-        <keyframe valuestring="" transitiontime="0" property="1" type="0" additionaltrackid="" time="0" value="-55.83"/>
-        <keyframe valuestring="" transitiontime="0" property="2" type="0" additionaltrackid="" time="0" value="120"/>
-        <keyframe valuestring="" transitiontime="0" property="3" type="0" additionaltrackid="" time="0" value="4"/>
-        <keyframe valuestring="" transitiontime="0" bezierinvalue="-72.0237" bezieroutvalue="-72.0237" property="0" type="2" bezierintime="33.6" value="-72.0237" additionaltrackid="" time="48" bezierouttime="76.2"/>
-        <keyframe valuestring="" transitiontime="0" bezierinvalue="-30.4155" bezieroutvalue="-30.4155" property="1" type="2" bezierintime="33.6" value="-30.4155" additionaltrackid="" time="48" bezierouttime="76.2"/>
-        <keyframe valuestring="" transitiontime="0" bezierinvalue="95.6867" bezieroutvalue="95.6867" property="2" type="2" bezierintime="33.6" value="95.6867" additionaltrackid="" time="48" bezierouttime="76.2"/>
-        <keyframe valuestring="" transitiontime="0" bezierinvalue="29.8336" bezieroutvalue="29.8336" property="0" type="2" bezierintime="113.8" value="29.8336" additionaltrackid="" time="142" bezierouttime="10142"/>
-        <keyframe valuestring="" transitiontime="0" bezierinvalue="-36.3162" bezieroutvalue="-36.3162" property="1" type="2" bezierintime="113.8" value="-36.3162" additionaltrackid="" time="142" bezierouttime="10142"/>
-        <keyframe valuestring="" transitiontime="0" bezierinvalue="95.6867" bezieroutvalue="95.6867" property="2" type="2" bezierintime="113.8" value="95.6867" additionaltrackid="" time="142" bezierouttime="10142"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1">
+      <clip animtitle="Animation01" cliptitle="Clip01" length="142" nextclipnodeid="node2" nextclipstartview="-47.43/-55.83/120/4" nextcliptitle="Clip01" nodeid="node2">
+        <keyframe property="0" time="0" transitiontime="0" type="0" value="-47.43" valuestring=""/>
+        <keyframe property="1" time="0" transitiontime="0" type="0" value="-55.83" valuestring=""/>
+        <keyframe property="2" time="0" transitiontime="0" type="0" value="120" valuestring=""/>
+        <keyframe property="3" time="0" transitiontime="0" type="0" value="4" valuestring=""/>
+        <keyframe bezierintime="33.6" bezierinvalue="-72.0237" bezierouttime="76.2" bezieroutvalue="-72.0237" property="0" time="48" transitiontime="0" type="2" value="-72.0237" valuestring=""/>
+        <keyframe bezierintime="33.6" bezierinvalue="-30.4155" bezierouttime="76.2" bezieroutvalue="-30.4155" property="1" time="48" transitiontime="0" type="2" value="-30.4155" valuestring=""/>
+        <keyframe bezierintime="33.6" bezierinvalue="95.6867" bezierouttime="76.2" bezieroutvalue="95.6867" property="2" time="48" transitiontime="0" type="2" value="95.6867" valuestring=""/>
+        <keyframe bezierintime="113.8" bezierinvalue="29.8336" bezierouttime="10142" bezieroutvalue="29.8336" property="0" time="142" transitiontime="0" type="2" value="29.8336" valuestring=""/>
+        <keyframe bezierintime="113.8" bezierinvalue="-36.3162" bezierouttime="10142" bezieroutvalue="-36.3162" property="1" time="142" transitiontime="0" type="2" value="-36.3162" valuestring=""/>
+        <keyframe bezierintime="113.8" bezierinvalue="95.6867" bezierouttime="10142" bezieroutvalue="95.6867" property="2" time="142" transitiontime="0" type="2" value="95.6867" valuestring=""/>
       </clip>
     </animation>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
   </panorama>
-  <panorama id="node1">
+  <panorama hideabout="1" id="node1">
+    <input height="3600" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3600">
+      <level height="3600" predecode="0" preload="0" width="3600"/>
+      <level height="1800" predecode="0" preload="0" width="1800"/>
+      <level height="900" predecode="0" preload="0" width="900"/>
+      <level height="450" predecode="1" preload="1" width="450"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <userdata altitude="11.40" author="Eduardo Proboste" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-40.20618700" longitude="-72.26196400" nodeid="node1" source="" tags="Fotos360 termas llifen" title="Parque"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="-90.5753" tilt="-18.8359" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="270" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="120" pan="94.0452" projection="4" tilt="-66.4665"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" altitude="11.40" customnodeid="" nodeid="node1" copyright="" tags="Fotos360 termas llifen" longitude="-72.261964" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="-40.206187" author="Eduardo Proboste" title="Parque" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" url="{node3}" distance="35.9361" tilt="-13.49" pan="-141.03" id="Habitación 6" target="-90.6/-18.8/70.0" title="Habitación 6" description=""/>
-      <hotspot skinid="ht_node" pan="-54.39" url="{node5}" id="Point01" tilt="0.43" target="" title="Restaurante Sazon" description=""/>
-      <hotspot skinid="ht_node" pan="-61.49" url="{node4}" id="Point02" tilt="-2.78" target="$fwd" title="Recepción Hotel Spa Termas Llifén" description=""/>
-      <hotspot skinid="ht_node" pan="-37" url="{node6}" id="Point03" tilt="-5.25" target="" title="Piscina Termal" description=""/>
-      <hotspot skinid="ht_node" pan="-156.55" url="{node9}" id="Point04" tilt="-14" target="" title="Habiotación 8." description=""/>
-      <hotspot skinid="ht_node" pan="-100.26" url="{node11}" id="Point05" tilt="-10.5" target="" title="Habitacion 2 (doble)" description=""/>
-      <hotspot skinid="ht_node" pan="-111.37" url="{node12}" id="Point06" tilt="-13.24" target="" title="Habitación 4" description=""/>
+    <hotspots>
+      <hotspot description="" distance="35.9361" id="Habitación 6" pan="-6.15611" skinid="ht_node" target="-90.6/-18.8/70.0" tilt="-42.7501" title="Habitación 6" url="{node3}"/>
+      <hotspot description="" id="Point01" pan="97.4066" skinid="ht_node" target="" tilt="-16.4346" title="Restaurante Sazon" url="{node5}"/>
+      <hotspot description="" id="Point02" pan="91.1713" skinid="ht_node" target="$fwd" tilt="-23.6693" title="Recepción Hotel Spa Termas Llifén" url="{node4}"/>
+      <hotspot description="" id="Point03" pan="116.128" skinid="ht_node" target="" tilt="-33.5703" title="Piscina Termal" url="{node6}"/>
+      <hotspot description="" id="Point04" pan="-26.0997" skinid="ht_node" target="" tilt="-37.0566" title="Habiotación 8." url="{node9}"/>
+      <hotspot description="" id="Point05" pan="42.4663" skinid="ht_node" target="" tilt="-42.2481" title="Habitacion 2 (doble)" url="{node11}"/>
+      <hotspot description="" id="Point06" pan="17.9697" skinid="ht_node" target="" tilt="-47.185" title="Habitación 4" url="{node12}"/>
     </hotspots>
     <media>
-      <video handcursor="1" popbackmode="0" pansize="10.000" height="100" startmutedmobile="0" width="100" ambientlevel="0.000" id="Element02" hidepinned="0" clickmode="2" mode="3" nodechangekeep="0" tilt="-16.050" field="90.000" rotz="-7.000" loop="-1" fov="14.097" tiltsize="10.000" pan="-86.320" rotx="0.000" stretch="1.000" popoutscaling="100" roty="-31.000" level="1.000">
+      <video ambientlevel="0.000" clickmode="2" field="90.000" fov="14.964" handcursor="1" height="100" hidepinned="0" id="Element02" level="1.000" loop="-1" mode="3" nodechangekeep="0" pan="-9.647" pansize="10.000" popbackmode="0" popoutscaling="100" rotx="4.214" roty="-56.643" rotz="-68.075" startmutedmobile="0" stretch="0.797" tilt="-64.462" tiltsize="10.000" width="100">
         <source url="media/y2mate.com - Testimonio de clientes Hotel Spa Termas LLifen_1080pFHR.mp4"/>
       </video>
-      <video handcursor="0" popbackmode="0" pansize="10.000" height="2160" startmutedmobile="0" width="3840" ambientlevel="0.000" id="Element01" hidepinned="0" clickmode="1" mode="3" nodechangekeep="0" tilt="-30.040" field="90.000" rotz="13.000" loop="-1" fov="20.470" tiltsize="10.000" pan="-35.730" rotx="34.000" stretch="0.800" popoutscaling="100" roty="27.000" level="1.000">
+      <video ambientlevel="0.000" clickmode="1" field="90.000" fov="11.610" handcursor="0" height="2160" hidepinned="0" id="Element01" level="1.000" loop="-1" mode="3" nodechangekeep="0" pan="-118.866" pansize="10.000" popbackmode="0" popoutscaling="100" rotx="5.622" roty="-26.705" rotz="-3.808" startmutedmobile="0" stretch="1.593" tilt="-76.418" tiltsize="10.000" width="3840">
         <source url="media/atardecer febrero 1c.mp4"/>
       </video>
-      <sound mode="3" nodechangekeep="0" tilt="-21.840" field="90.000" pansize="10.000" loop="1" startmutedmobile="0" tiltsize="10.000" pan="-302.990" ambientlevel="0.000" id="Element03" level="1.000">
+      <sound ambientlevel="0.000" field="90.000" id="Element03" level="1.000" loop="1" mode="3" nodechangekeep="0" pan="57.010" pansize="10.000" startmutedmobile="0" tilt="-21.840" tiltsize="10.000">
         <source mono="0" url="media/y2mate.com - Wake Me Up  Avicii violincellobass cover  Simply Three.mp3"/>
       </sound>
     </media>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node3">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node3">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata altitude="3.30" author="Eduardo Proboste" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-40.20589900" longitude="-72.26177200" nodeid="node3" source="" tags="Fotos360 termas llifen" title="Habitación 6"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="-14.92" tilt="-23.41" fov="120"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="270" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="120" pan="-14.92" projection="4" tilt="-23.41"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" altitude="3.30" customnodeid="" nodeid="node3" copyright="" tags="Fotos360 termas llifen" longitude="-72.261772" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="-40.205899" author="Eduardo Proboste" title="Habitación 6" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" url="{node1}" distance="35.9361" tilt="-9.45" pan="-176.73" id="Point01" target="-90.6/-18.8/70.0" title="Parque" description="Parque 3 hetareas "/>
-      <hotspot skinid="ht_url" pan="-285.5" url="https://www.termasllifen.cl/tarifas-habitaciones" id="Point02" tilt="-0.1" target="_blank" title="Tarifas habitaciones " description="Comodas habitaciones &#xa;1 cama king 2 camas de 1 plaza &#xa;Frigobar"/>
-      <hotspot skinid="ht_info" pan="-54.5" url="" id="Point03" tilt="-23.43" target="" title="Habitación Cuadruple" description="1 Cama King 2 camas de 1 plaza &#xa;1 Frigobar&#xa;"/>
+    <hotspots>
+      <hotspot description="Parque 3 hetareas " distance="35.9361" id="Point01" pan="-176.73" skinid="ht_node" target="-90.6/-18.8/70.0" tilt="-9.45" title="Parque" url="{node1}"/>
+      <hotspot description="Comodas habitaciones &#xa;1 cama king 2 camas de 1 plaza &#xa;Frigobar" id="Point02" pan="74.5" skinid="ht_url" target="_blank" tilt="-0.1" title="Tarifas habitaciones " url="https://www.termasllifen.cl/tarifas-habitaciones"/>
+      <hotspot description="1 Cama King 2 camas de 1 plaza &#xa;1 Frigobar&#xa;" id="Point03" pan="-54.5" skinid="ht_info" target="" tilt="-23.43" title="Habitación Cuadruple" url=""/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node4">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node4">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="Eduardo Proboste" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node4" source="" tags="Fotos360 termas llifen" title="Recpeción Hotel Spa Termas LLifén"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="0" tilt="0" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="330" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="70" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node4" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="Eduardo Proboste" title="Recpeción Hotel Spa Termas LLifén" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-328.97" url="{node5}" id="Point01" tilt="-0.87" target="" title="Restaurante Sazon" description=""/>
-      <hotspot skinid="ht_node" pan="-214.3" url="{node1}" id="Point02" tilt="4.63" target="" title="Parque" description=""/>
-      <hotspot skinid="ht_node" pan="-48.24" url="{node7}" id="Point03" tilt="-4.94" target="" title="Venta de Productos Locales" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="31.03" skinid="ht_node" target="" tilt="-0.87" title="Restaurante Sazon" url="{node5}"/>
+      <hotspot description="" id="Point02" pan="145.7" skinid="ht_node" target="" tilt="4.63" title="Parque" url="{node1}"/>
+      <hotspot description="" id="Point03" pan="-48.24" skinid="ht_node" target="" tilt="-4.94" title="Venta de Productos Locales" url="{node7}"/>
     </hotspots>
     <media>
-      <video handcursor="0" popbackmode="0" pansize="10.000" height="400" startmutedmobile="0" width="480" ambientlevel="0.000" id="Element01" hidepinned="0" clickmode="2" mode="3" nodechangekeep="0" tilt="0.030" field="90.000" rotz="0.000" loop="1" fov="14.640" tiltsize="10.000" pan="-3.950" rotx="-13.000" stretch="1.000" popoutscaling="100" roty="0.000" level="1.000">
+      <video ambientlevel="0.000" clickmode="2" field="90.000" fov="14.640" handcursor="0" height="400" hidepinned="0" id="Element01" level="1.000" loop="1" mode="3" nodechangekeep="0" pan="-3.950" pansize="10.000" popbackmode="0" popoutscaling="100" rotx="-13.000" roty="0.000" rotz="0.000" startmutedmobile="0" stretch="1.000" tilt="0.030" tiltsize="10.000" width="480">
         <source url="media/Video Recep bienvenida ok6.mp4"/>
       </video>
     </media>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node5">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node5">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="Eduardo Proboste" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node5" source="" tags="Fotos360 termas llifen" title="Restaurante Sazon"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="1.38" tilt="-20.52" fov="94.8"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="270" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="94.8" pan="1.38" projection="4" tilt="-20.52"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node5" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="Eduardo Proboste" title="Restaurante Sazon" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-339.8" url="{node4}" id="Point01" tilt="-2.28" target="" title="Recpeción Hotel Spa Termas LLifén" description=""/>
-      <hotspot skinid="ht_node" pan="-37.96" url="{node6}" id="Point02" tilt="-3.29" target="" title="Piscina Termal" description=""/>
-      <hotspot skinid="ht_node" pan="-11.58" url="{node1}" id="Point03" tilt="-1.24" target="" title="Parque" description=""/>
-      <hotspot skinid="ht_info" pan="-359.03" url="" id="Point04" tilt="-7.04" target="" title="Zona de juegos niños" description=""/>
-      <hotspot skinid="ht_url" pan="-23.32" url="https://www.termasllifen.cl/carta-noche-sazon" id="Point05" tilt="-18.21" target="_blank" title="Carta Restaurante Sazon " description=""/>
-      <hotspot skinid="ht_info" pan="-287.36" url="" id="Point06" tilt="-1.54" target="" title="Parrilla" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="20.2" skinid="ht_node" target="" tilt="-2.28" title="Recpeción Hotel Spa Termas LLifén" url="{node4}"/>
+      <hotspot description="" id="Point02" pan="-37.96" skinid="ht_node" target="" tilt="-3.29" title="Piscina Termal" url="{node6}"/>
+      <hotspot description="" id="Point03" pan="-11.58" skinid="ht_node" target="" tilt="-1.24" title="Parque" url="{node1}"/>
+      <hotspot description="" id="Point04" pan="0.97" skinid="ht_info" target="" tilt="-7.04" title="Zona de juegos niños" url=""/>
+      <hotspot description="" id="Point05" pan="-23.32" skinid="ht_url" target="_blank" tilt="-18.21" title="Carta Restaurante Sazon " url="https://www.termasllifen.cl/carta-noche-sazon"/>
+      <hotspot description="" id="Point06" pan="72.64" skinid="ht_info" target="" tilt="-1.54" title="Parrilla" url=""/>
     </hotspots>
     <media>
-      <sound mode="3" nodechangekeep="0" tilt="-13.290" field="90.000" pansize="10.000" loop="1" startmutedmobile="0" tiltsize="10.000" pan="-291.040" ambientlevel="0.000" id="Element01" level="1.000">
+      <sound ambientlevel="0.000" field="90.000" id="Element01" level="1.000" loop="1" mode="3" nodechangekeep="0" pan="68.960" pansize="10.000" startmutedmobile="0" tilt="-13.290" tiltsize="10.000">
         <source mono="0" url="media/y2mate.com - Memories  Maroon 5  Karolina Protsenko  Violin Cover.mp3"/>
       </sound>
     </media>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node6">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node6">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="Eduardo Proboste" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node6" source="" tags="Fotos360 termas llifen" title="Piscina Termal"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="-19.94" tilt="-4.68" fov="102.55"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="270" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="102.55" pan="-19.94" projection="4" tilt="-4.68"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="270" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node6" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="Eduardo Proboste" title="Piscina Termal" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-97.06" url="{node1}" id="Point01" tilt="-1.22" target="" title="Parque" description=""/>
-      <hotspot skinid="ht_node" pan="-359.32" url="{node4}" id="Point02" tilt="0.96" target="" title="Recpeción Hotel Spa Termas LLifén" description=""/>
-      <hotspot skinid="ht_node" pan="-332.63" url="{node5}" id="Point03" tilt="1.47" target="" title="Restaurante Sazon" description=""/>
-      <hotspot skinid="ht_node" pan="-74.61" url="{node3}" id="Point04" tilt="3" target="" title="Habitación 6" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="-97.06" skinid="ht_node" target="" tilt="-1.22" title="Parque" url="{node1}"/>
+      <hotspot description="" id="Point02" pan="0.68" skinid="ht_node" target="" tilt="0.96" title="Recpeción Hotel Spa Termas LLifén" url="{node4}"/>
+      <hotspot description="" id="Point03" pan="27.37" skinid="ht_node" target="" tilt="1.47" title="Restaurante Sazon" url="{node5}"/>
+      <hotspot description="" id="Point04" pan="-74.61" skinid="ht_node" target="" tilt="3" title="Habitación 6" url="{node3}"/>
     </hotspots>
     <media>
-      <sound mode="3" nodechangekeep="0" tilt="-27.390" field="90.000" pansize="13.000" loop="1" startmutedmobile="0" tiltsize="14.000" pan="-352.440" ambientlevel="0.000" id="Element01" level="1.000">
+      <sound ambientlevel="0.000" field="90.000" id="Element01" level="1.000" loop="1" mode="3" nodechangekeep="0" pan="7.560" pansize="13.000" startmutedmobile="0" tilt="-27.390" tiltsize="14.000">
         <source mono="0" url="media/agua.mp3"/>
       </sound>
     </media>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node7">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node7">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node7" source="" tags="Fotos360 termas llifen" title="Tienda Hotel spa Termas LLifen "/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="0" tilt="0" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="330" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="70" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node7" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="" title="Tienda Hotel spa Termas LLifen " description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-312.66" url="{node4}" id="Point01" tilt="-4.68" target="" title="Recpeción Hotel Spa Termas LLifén" description=""/>
-      <hotspot skinid="ht_node" pan="-213.19" url="{node6}" id="Point02" tilt="-4.69" target="" title="Piscina Termal" description=""/>
-      <hotspot skinid="ht_node" pan="-290.13" url="{node5}" id="Point03" tilt="-0.56" target="" title="Restaurante Sazon" description=""/>
-      <hotspot skinid="ht_node" pan="-101.31" url="{node3}" id="Point04" tilt="-2.76" target="" title="Habitación 6" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="47.34" skinid="ht_node" target="" tilt="-4.68" title="Recpeción Hotel Spa Termas LLifén" url="{node4}"/>
+      <hotspot description="" id="Point02" pan="146.81" skinid="ht_node" target="" tilt="-4.69" title="Piscina Termal" url="{node6}"/>
+      <hotspot description="" id="Point03" pan="69.87" skinid="ht_node" target="" tilt="-0.56" title="Restaurante Sazon" url="{node5}"/>
+      <hotspot description="" id="Point04" pan="-101.31" skinid="ht_node" target="" tilt="-2.76" title="Habitación 6" url="{node3}"/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node8">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node8">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node8" source="" tags="Fotos360 termas llifen" title="Baña Habitacion 6"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="0" tilt="0" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="330" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="70" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node8" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="" title="Baña Habitacion 6" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-83.03" url="{node8}" id="Point01" tilt="-12.59" target="" title="Baña Habitacion 6" description=""/>
-      <hotspot skinid="ht_node" pan="-272.22" url="{node1}" id="Point02" tilt="-4.73" target="" title="Parque" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="-83.03" skinid="ht_node" target="" tilt="-12.59" title="Baña Habitacion 6" url="{node8}"/>
+      <hotspot description="" id="Point02" pan="87.78" skinid="ht_node" target="" tilt="-4.73" title="Parque" url="{node1}"/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node9">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node9">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node9" source="" tags="Fotos360 termas llifen" title="Habiotación 8."/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="0" tilt="0" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="330" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="70" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node9" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="" title="Habiotación 8." description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-122.17" url="{node13}" id="Point01" tilt="-4.06" target="" title="Habitacíon 8 Jacuzzi" description=""/>
-      <hotspot skinid="ht_node" pan="-125.61" url="{node1}" id="Point02" tilt="14.28" target="" title="Parque" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="-122.17" skinid="ht_node" target="" tilt="-4.06" title="Habitacíon 8 Jacuzzi" url="{node13}"/>
+      <hotspot description="" id="Point02" pan="-125.61" skinid="ht_node" target="" tilt="14.28" title="Parque" url="{node1}"/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node10">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node10">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node10" source="" tags="Fotos360 termas llifen" title="Habitación 8"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="0" tilt="0" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="330" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="70" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node10" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="" title="Habitación 8" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-141.95" url="{node1}" id="Point01" tilt="0.69" target="" title="Parque" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="-141.95" skinid="ht_node" target="" tilt="0.69" title="Parque" url="{node1}"/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node11">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node11">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node11" source="" tags="Fotos360 termas llifen" title="Habitacion 2 (doble)"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="0" tilt="0" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="330" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="70" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node11" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="" title="Habitacion 2 (doble)" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_info" pan="-87.67" url="" id="Point01" tilt="-23.48" target="" title="Cama King sabalas 400 hilos" description=""/>
-      <hotspot skinid="ht_node" pan="-350.59" url="{node1}" id="Point02" tilt="1.19" target="" title="Parque" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="-87.67" skinid="ht_info" target="" tilt="-23.48" title="Cama King sabalas 400 hilos" url=""/>
+      <hotspot description="" id="Point02" pan="9.41" skinid="ht_node" target="" tilt="1.19" title="Parque" url="{node1}"/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node12">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node12">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node12" source="" tags="Fotos360 termas llifen" title="Habitación 4"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="0" tilt="0" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="330" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="70" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node12" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="" title="Habitación 4" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_info" pan="-248.02" url="" id="Point01" tilt="-31.94" target="" title="Cama King - Sabanas 400 hilos" description=""/>
-      <hotspot skinid="ht_info" pan="-306.66" url="" id="Point02" tilt="-15.77" target="" title="Cama de 1,5 plazas " description=""/>
-      <hotspot skinid="ht_node" pan="-159.26" url="{node1}" id="Point03" tilt="1.96" target="" title="Parque" description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="111.98" skinid="ht_info" target="" tilt="-31.94" title="Cama King - Sabanas 400 hilos" url=""/>
+      <hotspot description="" id="Point02" pan="53.34" skinid="ht_info" target="" tilt="-15.77" title="Cama de 1,5 plazas " url=""/>
+      <hotspot description="" id="Point03" pan="-159.26" skinid="ht_node" target="" tilt="1.96" title="Parque" url="{node1}"/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
-  <panorama id="node13">
-    <input levelbiashidpi="1.000" leveltilesize="510" levelingroll="0" overlap="1" height="2048" width="2048" levelbias="0.400" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0">
-      <level width="2048" predecode="0" preload="0" height="2048"/>
-      <level width="1024" predecode="0" preload="0" height="1024"/>
-      <level width="512" predecode="0" preload="0" height="512"/>
-      <level width="256" predecode="1" preload="1" height="256"/>
-      <preview strip="1" color="0x808080"/>
+  <panorama hideabout="1" id="node13">
+    <input height="2048" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="2048">
+      <level height="2048" predecode="0" preload="0" width="2048"/>
+      <level height="1024" predecode="0" preload="0" width="1024"/>
+      <level height="512" predecode="0" preload="0" width="512"/>
+      <level height="256" predecode="1" preload="1" width="256"/>
+      <preview color="0x808080" strip="1"/>
     </input>
+    <userdata author="" comment="" copyright="" customnodeid="" datetime="01-01-1970 0:00" description="" heading="0" hideinlist="0" info="" latitude="-1000.00000000" longitude="0.00000000" nodeid="node13" source="" tags="Fotos360 termas llifen" title="Habitacíon 8 Jacuzzi"/>
     <view fovmode="0" pannorth="0">
-      <start projection="4" pan="0" tilt="0" fov="70"/>
-      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max fovstereographic="330" pan="360" fovfisheye="360" tilt="90" scaletofit="1" fov="120"/>
+      <start fov="70" pan="0" projection="4" tilt="0"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="2" pan="0" tilt="-90"/>
+      <max fov="120" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
     </view>
-    <userdata heading="0" customnodeid="" nodeid="node13" copyright="" tags="Fotos360 termas llifen" longitude="" source="" datetime="01-01-1970 0:00" comment="" info="" latitude="" author="" title="Habitacíon 8 Jacuzzi" description=""/>
-    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
-      <label bordercolor="0x000000" borderradius="1" borderalpha="1" textalpha="1" height="20" backgroundcolor="0xffffff" width="180" textcolor="0x000000" enabled="1" border="1" backgroundalpha="1" background="1" wordwrap="1"/>
-      <polystyle mode="0" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
-      <hotspot skinid="ht_node" pan="-341.9" url="{node9}" id="Point01" tilt="-4.33" target="" title="Habiotación 8." description=""/>
+    <hotspots>
+      <hotspot description="" id="Point01" pan="18.1" skinid="ht_node" target="" tilt="-4.33" title="Habiotación 8." url="{node9}"/>
     </hotspots>
     <media/>
-    <transition zoomafterinfov="90" softedge="0" zoomafteroutfov="20" blendcolor="0x000000" zoomin="0" type="crossdissolve" zoomoutpause="1" enabled="1" blendtime="1" delay="none" zoomspeed="2" zoomfov="20" zoomout="0"/>
-    <animation animsequence="Animation01" syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0"/>
-    <control simulatemass="1" invertcontrol="1" contextvr="1" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedkeyboard="0" hideabout="0" lockedkeyboardzoom="0" invertwheel="0" contextfullscreen="1" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" contextprojections="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="1" useinautorotation="1"/>
   </panorama>
   <masternode>
-    <userdata comment="" author="" title="" description="" copyright="" tags=""/>
+    <userdata author="" comment="" copyright="" description="" tags="" title=""/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="90" zoomafteroutfov="20" zoomfov="20" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition enabled="1" speed="0.50"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="1" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1">
+      <menulink text="Termas LLifen " url="https://www.termasllifen.cl/"/>
+    </control>
     <animationsequences>
       <sequence title="Animation01">
-        <sequenceelement startview="-47.43/-55.83/120/4" cliptitle="Clip01" nodeid="node2" index="0"/>
+        <sequenceelement cliptitle="Clip01" index="0" nodeid="node2" startview="-47.43/-55.83/120/4"/>
       </sequence>
     </animationsequences>
+    <hotspots smoothmovement="0">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+    </hotspots>
   </masternode>
 </tour>

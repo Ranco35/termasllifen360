@@ -3,8 +3,6 @@
 	"type": "panorama",
 	"external": {
 		"js": [
-			"https://www.youtube.com/iframe_api",
-			"https://player.vimeo.com/api/player.js",
 			"3rdparty/lottie/lottie.min.js"
 		],
 		"css": []
@@ -16,11 +14,9 @@
 	"player": {
 		"js": "pano2vr_player.js"
 	},
-	"creationdate": "2026-01-12T15:39:33.239Z",
+	"creationdate": "2026-01-26T13:07:46.452Z",
 	"configuration": "pano.xml",
 	"preview": {
-		"img": "preview.jpg",
-		"width": 640,
-		"height": 480
+		"img": "preview.jpg"
 	}
 }
