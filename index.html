@@ -2,7 +2,7 @@
 <html>
 	<head>
 		<meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
-		<title></title>
+		<title>Tour virtual 360° | Hotel Spa Termas Llifén</title>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0" />
 		<meta name="apple-mobile-web-app-capable" content="yes" />
 		<meta name="apple-mobile-web-app-status-bar-style" content="black" />
@@ -32,6 +32,14 @@
 			::-webkit-scrollbar-thumb {
 				background-color:  rgba(255,255,255,0.5);
 			}
+			/* logo Termas Llifén: vuelve a la web */
+			#tl-logo{position:fixed;top:26px;left:80px;z-index:2147483000;display:flex;align-items:center;gap:8px;
+				padding:4px 14px 4px 4px;background:rgba(255,255,255,.92);border-radius:999px;text-decoration:none;
+				color:#1c2b26;font:600 16px/1 "Cormorant Garamond",Georgia,serif;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+			#tl-logo img{width:34px;height:34px;border-radius:50%;display:block}
+			#tl-logo span{white-space:nowrap}
+			#tl-logo small{display:block;font:500 9px/1.2 Arial,sans-serif;letter-spacing:.04em;opacity:.7}
+			@media (max-width:420px){#tl-logo{top:24px;left:76px;font-size:14px;padding-right:10px}#tl-logo img{width:30px;height:30px}}
 		</style>
 	</head>
 	<body>
@@ -83,5 +91,9 @@
 			<p><b>Please enable Javascript!</b></p>
 		</noscript>
 <!-- - - - - - - 8<- - - - - - cut here - - - - - 8<- - - - - - - -->
+		<a id="tl-logo" href="https://www.termasllifen.cl/" target="_top" title="Ir a termasllifen.cl">
+			<img src="https://www.termasllifen.cl/web/image/website/4/logo/termasllifen.cl" alt="Termas Llifén">
+			<span>Termas Llifén<small>Ir a la web</small></span>
+		</a>
 	</body>
 </html>
